@@ -98,9 +98,9 @@ def attack_salt_and_pepper(image, amount=0.05):
 # --- Main Interactive Script Logic ---
 if __name__ == "__main__":
     try:
-        source_image = cv2.imread('lena_watermarked_color.png')
+        source_image = cv2.imread('protected_v4.png')
         if source_image is None:
-            raise FileNotFoundError("'lena_watermarked_color.png' not found.")
+            raise FileNotFoundError("'protected_v3,png' not found.")
         
         # --- Display the Menu and Get User Input ---
         print("\n--- CHOOSE AN ATTACK TO PERFORM ---")
@@ -135,7 +135,7 @@ if __name__ == "__main__":
 
         # Save the attacked image if an attack was successfully performed
         if attacked_image is not None:
-            output_filename = 'lena_attacked.png'
+            output_filename = 'attacked_v4.png'
             cv2.imwrite(output_filename, attacked_image)
             print(f"\nSuccessfully performed forgery: '{attack_type}'")
             print(f"Attacked image saved as: {output_filename}")
